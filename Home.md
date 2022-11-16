@@ -3,7 +3,7 @@
 * 
 * 
 * 
-* 
+* Grecia Azul Lossani
 * Facundo Villalba
 * Eduardo Zurbriggen
 * Lucas Sánchez
