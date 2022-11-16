@@ -5,7 +5,7 @@
 * 
 * 
 * 
-* 
+* Eduardo Zurbriggen
 * Lucas Sánchez
 
 ## Objetivo
