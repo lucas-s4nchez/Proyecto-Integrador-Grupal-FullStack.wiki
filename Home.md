@@ -2,7 +2,7 @@
 ## Integrantes:
 * 
 * 
-* 
+* Danilo Oviedo
 * Grecia Azul Lossani
 * Facundo Villalba
 * Eduardo Zurbriggen
