@@ -1,7 +1,7 @@
 # Proyecto Integrador Grupal Full Stack 
 ## Integrantes:
 * 
-* 
+* Floriana Vosahlo
 * Danilo Oviedo
 * Grecia Azul Lossani
 * Facundo Villalba
